@@ -1,0 +1,24 @@
+[
+  {
+    "id": "27b3a6db-7adf-499c-ab2f-d0468af63e0d",
+    "file": "backend/src/main/java/org/samak/banana/config/PlushConverter.java",
+    "line": 19,
+    "title": "vewe",
+    "description": "",
+    "username": "SNO",
+    "wantedLevel": 3,
+    "complexity": "Easy",
+    "status": "Submitted",
+    "priority": "",
+    "risk": "Medium",
+    "targetVersion": "",
+    "comment": "",
+    "estimation": 0,
+    "jira": "",
+    "currentModule": "org.samak.banana:banana-backend",
+    "links": {},
+    "type": "",
+    "creationDate": 1771590314,
+    "updateDate": 1771590314
+  }
+]
